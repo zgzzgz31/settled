@@ -1,0 +1,19 @@
+name: 功能建议
+description: 为「落定 (Settled)」提出克制且实用的新想法
+title: "[Feat]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 使用场景与痛点
+      description: 描述在日常使用中希望解决的具体问题。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的实现方式
+      description: 简述你理想中的交互或视觉表现。
+    validations:
+      required: true

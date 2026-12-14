@@ -1,0 +1,30 @@
+name: Bug 反馈
+description: 反馈在使用「落定 (Settled)」时遇到的异常或显示问题
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 请简述你遇到的问题以及预期行为。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 切换到「紧凑悬浮窗 / 悬浮球 / 主窗口」
+        2. 点击或拖动 ...
+        3. 出现异常现象 ...
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 系统与显示环境
+      description: 例如：Windows 11 23H2 / 150% DPI 缩放 / 流光玻璃主题
+      placeholder: Windows 11, 175% DPI, 便携版 v1.0.0
+    validations:
+      required: false
