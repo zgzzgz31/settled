@@ -1,0 +1,396 @@
+:root,
+[data-theme="light"] {
+  --spring-bouncy: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --spring-smooth: cubic-bezier(0.28, 1.24, 0.42, 1);
+
+  --bg-rgb: 247, 244, 237;
+  --bg-sidebar-rgb: 240, 236, 227;
+  --glass-alpha-scale: 1;
+  --shell-glass-sheen: none;
+  --card-bg: rgba(255, 253, 249, 0.72);
+  --card-bg-hover: rgba(255, 254, 251, 0.92);
+  --input-bg: rgba(255, 253, 250, 0.84);
+  --dialog-bg: rgb(247, 244, 237);
+  --border-subtle: rgba(45, 40, 32, 0.09);
+  --border-strong: rgba(45, 40, 32, 0.16);
+
+  /* Liquid Glass UI Tokens (Light - Clear Crystal Bezel + Prismatic Rim) */
+  --lg-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.62) 0%, rgba(248, 250, 252, 0.42) 100%);
+  --lg-bg-subtle: rgba(255, 255, 255, 0.04);
+  --lg-border: rgba(45, 40, 32, 0.11);
+  --lg-border-hover: rgba(255, 255, 255, 0.92);
+  --lg-specular-rim: inset 0 1px 0.8px rgba(255, 255, 255, 0.92), inset 1px 0 0.5px rgba(255, 255, 255, 0.5), inset 0 -1px 0.8px rgba(45, 40, 32, 0.07);
+  --lg-chromatic-rim: inset 0 1px 0.8px rgba(255, 255, 255, 0.95), inset 1px 0 1px rgba(130, 232, 255, 0.26), inset -1px -1px 1px rgba(255, 212, 185, 0.22), inset 0 -1px 0.8px rgba(32, 36, 42, 0.08);
+  --lg-rest-pill-bg: #ffffff;
+  --lg-caustic-color: rgba(255, 255, 255, 0.78);
+  --lg-shadow: 0 2px 8px rgba(24, 28, 34, 0.07), 0 1px 2px rgba(24, 28, 34, 0.04);
+  --lg-shadow-hover: 0 6px 16px rgba(24, 28, 34, 0.12), 0 2px 5px rgba(24, 28, 34, 0.06);
+  --lg-track-bg: rgba(45, 40, 32, 0.065);
+  --lg-lens-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(248, 245, 238, 0.76) 100%);
+  --lg-lens-shadow: inset 0 1px 0.5px rgba(255, 255, 255, 0.95), 0 2px 8px rgba(32, 28, 22, 0.1);
+  --lg-active-bg: linear-gradient(180deg, rgba(255, 246, 243, 0.92) 0%, rgba(249, 232, 227, 0.75) 100%);
+  --lg-active-border: rgba(209, 78, 58, 0.28);
+
+  --ink-primary: #23211e;
+  --ink-secondary: #686259;
+  --ink-muted: #9a9388;
+
+  --vermilion: #d14e3a;
+  --vermilion-soft: rgba(209, 78, 58, 0.12);
+  --jade: #10a97e;
+  --jade-soft: rgba(16, 169, 126, 0.12);
+  --ochre: #c6862e;
+  --ochre-soft: rgba(198, 134, 46, 0.13);
+
+  --shadow-window: 0 5px 14px rgba(24, 22, 18, 0.16), 0 1px 4px rgba(24, 22, 18, 0.08);
+  --shadow-orb: 0 5px 14px rgba(24, 22, 18, 0.22), 0 1px 4px rgba(24, 22, 18, 0.1);
+  --scroll-thumb: rgba(60, 54, 46, 0.16);
+}
+
+[data-theme="dark"] {
+  --spring-bouncy: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --spring-smooth: cubic-bezier(0.28, 1.24, 0.42, 1);
+
+  --bg-rgb: 24, 26, 28;
+  --bg-sidebar-rgb: 19, 21, 23;
+  --glass-alpha-scale: 1;
+  --shell-glass-sheen: none;
+  --card-bg: rgba(38, 42, 45, 0.72);
+  --card-bg-hover: rgba(47, 52, 56, 0.88);
+  --input-bg: rgba(33, 36, 39, 0.84);
+  --dialog-bg: rgb(24, 26, 28);
+  --border-subtle: rgba(242, 237, 228, 0.09);
+  --border-strong: rgba(242, 237, 228, 0.17);
+
+  /* Liquid Glass UI Tokens (Dark - Smoked Crystal Bezel + Prismatic Rim) */
+  --lg-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.11) 0%, rgba(255, 255, 255, 0.04) 100%);
+  --lg-bg-subtle: rgba(255, 255, 255, 0.01);
+  --lg-border: rgba(255, 255, 255, 0.14);
+  --lg-border-hover: rgba(255, 255, 255, 0.34);
+  --lg-specular-rim: inset 0 1px 0.6px rgba(255, 255, 255, 0.3), inset 1px 0 0.5px rgba(255, 255, 255, 0.14), inset 0 -1px 0.6px rgba(0, 0, 0, 0.42);
+  --lg-chromatic-rim: inset 0 1px 0.8px rgba(255, 255, 255, 0.38), inset 1px 0 1px rgba(120, 230, 255, 0.22), inset -1px -1px 1px rgba(255, 196, 160, 0.16), inset 0 -1px 0.8px rgba(0, 0, 0, 0.45);
+  --lg-rest-pill-bg: #2f333a;
+  --lg-caustic-color: rgba(255, 255, 255, 0.24);
+  --lg-shadow: 0 3px 10px rgba(0, 0, 0, 0.28), 0 1px 2px rgba(0, 0, 0, 0.22);
+  --lg-shadow-hover: 0 8px 20px rgba(0, 0, 0, 0.42), 0 2px 6px rgba(0, 0, 0, 0.25);
+  --lg-track-bg: rgba(0, 0, 0, 0.3);
+  --lg-lens-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.07) 100%);
+  --lg-lens-shadow: inset 0 1px 0.5px rgba(255, 255, 255, 0.28), 0 3px 10px rgba(0, 0, 0, 0.36);
+  --lg-active-bg: linear-gradient(180deg, rgba(228, 108, 86, 0.26) 0%, rgba(228, 108, 86, 0.12) 100%);
+  --lg-active-border: rgba(228, 108, 86, 0.44);
+
+  --ink-primary: #ece7de;
+  --ink-secondary: #a09a90;
+  --ink-muted: #6e6961;
+
+  --vermilion: #e46c56;
+  --vermilion-soft: rgba(228, 108, 86, 0.16);
+  --jade: #22c799;
+  --jade-soft: rgba(34, 199, 153, 0.15);
+  --ochre: #e0a54e;
+  --ochre-soft: rgba(224, 165, 78, 0.16);
+
+  --shadow-window: 0 6px 15px rgba(0, 0, 0, 0.44), 0 1px 4px rgba(0, 0, 0, 0.28);
+  --shadow-orb: 0 5px 15px rgba(0, 0, 0, 0.48), 0 1px 4px rgba(0, 0, 0, 0.3);
+  --scroll-thumb: rgba(235, 229, 218, 0.16);
+}
+
+/* Apple Liquid Glass / OPPO ColorOS 光韵流光玻璃（浅色通透） */
+[data-theme="glass"] {
+  --spring-bouncy: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --spring-smooth: cubic-bezier(0.28, 1.24, 0.42, 1);
+
+  --bg-rgb: 240, 246, 255;
+  --bg-sidebar-rgb: 229, 239, 253;
+  --glass-alpha-scale: 0.78;
+  --shell-glass-sheen:
+    radial-gradient(120% 85% at 12% 0%, rgba(255, 255, 255, 0.76) 0%, rgba(162, 226, 255, 0.18) 42%, transparent 72%),
+    radial-gradient(90% 80% at 92% 96%, rgba(114, 236, 201, 0.22) 0%, rgba(196, 218, 255, 0.14) 48%, transparent 76%),
+    linear-gradient(155deg, rgba(255, 255, 255, 0.46) 0%, rgba(240, 247, 255, 0.14) 52%, rgba(255, 255, 255, 0.34) 100%);
+  --card-bg: rgba(255, 255, 255, 0.52);
+  --card-bg-hover: rgba(255, 255, 255, 0.76);
+  --input-bg: rgba(255, 255, 255, 0.62);
+  --dialog-bg: rgba(244, 249, 255, 0.88);
+  --border-subtle: rgba(255, 255, 255, 0.64);
+  --border-strong: rgba(255, 255, 255, 0.9);
+
+  --lg-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.7) 0%, rgba(238, 246, 255, 0.44) 100%);
+  --lg-bg-subtle: rgba(255, 255, 255, 0.16);
+  --lg-border: rgba(255, 255, 255, 0.72);
+  --lg-border-hover: rgba(255, 255, 255, 0.98);
+  --lg-specular-rim:
+    inset 0 1.2px 0.9px rgba(255, 255, 255, 0.98),
+    inset 1px 0 0.7px rgba(255, 255, 255, 0.66),
+    inset 0 -1px 0.8px rgba(48, 86, 130, 0.1);
+  --lg-chromatic-rim:
+    inset 0 1.4px 1px rgba(255, 255, 255, 0.98),
+    inset 1.2px 0 1.4px rgba(105, 224, 255, 0.46),
+    inset -1.2px -1px 1.4px rgba(255, 204, 188, 0.32),
+    inset 0 -1px 0.9px rgba(36, 70, 110, 0.12);
+  --lg-rest-pill-bg: rgba(255, 255, 255, 0.92);
+  --lg-caustic-color: rgba(255, 255, 255, 0.92);
+  --lg-shadow: 0 3px 11px rgba(22, 48, 82, 0.08), 0 1px 2px rgba(22, 48, 82, 0.05);
+  --lg-shadow-hover: 0 7px 20px rgba(22, 48, 82, 0.13), 0 2px 6px rgba(22, 48, 82, 0.07);
+  --lg-track-bg: rgba(16, 46, 84, 0.08);
+  --lg-lens-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(235, 245, 255, 0.72) 100%);
+  --lg-lens-shadow: inset 0 1px 0.8px rgba(255, 255, 255, 1), 0 3px 10px rgba(22, 48, 82, 0.12);
+  --lg-active-bg: linear-gradient(180deg, rgba(255, 240, 236, 0.88) 0%, rgba(255, 226, 220, 0.68) 100%);
+  --lg-active-border: rgba(224, 79, 62, 0.34);
+
+  --ink-primary: #121c29;
+  --ink-secondary: #43556b;
+  --ink-muted: #6c7f96;
+
+  --vermilion: #df4d3b;
+  --vermilion-soft: rgba(223, 77, 59, 0.14);
+  --jade: #0da67c;
+  --jade-soft: rgba(13, 166, 124, 0.14);
+  --ochre: #ce8220;
+  --ochre-soft: rgba(206, 130, 32, 0.14);
+
+  --shadow-window: 0 6px 15px rgba(18, 42, 76, 0.18), 0 1px 4px rgba(18, 42, 76, 0.09);
+  --shadow-orb: 0 6px 15px rgba(18, 42, 76, 0.22), 0 1px 4px rgba(18, 42, 76, 0.1);
+  --scroll-thumb: rgba(28, 60, 102, 0.18);
+}
+
+/* Apple Dark Liquid Glass / OPPO ColorOS 曜石玻璃（深色通透） */
+[data-theme="glass-dark"] {
+  --spring-bouncy: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --spring-smooth: cubic-bezier(0.28, 1.24, 0.42, 1);
+
+  --bg-rgb: 16, 22, 34;
+  --bg-sidebar-rgb: 11, 16, 26;
+  --glass-alpha-scale: 0.78;
+  --shell-glass-sheen:
+    radial-gradient(115% 80% at 10% 0%, rgba(120, 198, 255, 0.18) 0%, rgba(120, 198, 255, 0.04) 44%, transparent 72%),
+    radial-gradient(95% 80% at 92% 98%, rgba(34, 199, 153, 0.16) 0%, rgba(125, 160, 255, 0.06) 46%, transparent 76%),
+    linear-gradient(155deg, rgba(255, 255, 255, 0.11) 0%, rgba(255, 255, 255, 0.02) 48%, rgba(255, 255, 255, 0.07) 100%);
+  --card-bg: rgba(255, 255, 255, 0.075);
+  --card-bg-hover: rgba(255, 255, 255, 0.13);
+  --input-bg: rgba(255, 255, 255, 0.09);
+  --dialog-bg: rgba(18, 25, 39, 0.88);
+  --border-subtle: rgba(255, 255, 255, 0.14);
+  --border-strong: rgba(255, 255, 255, 0.28);
+
+  --lg-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.055) 100%);
+  --lg-bg-subtle: rgba(255, 255, 255, 0.03);
+  --lg-border: rgba(255, 255, 255, 0.19);
+  --lg-border-hover: rgba(255, 255, 255, 0.44);
+  --lg-specular-rim:
+    inset 0 1px 0.8px rgba(255, 255, 255, 0.36),
+    inset 1px 0 0.6px rgba(255, 255, 255, 0.18),
+    inset 0 -1px 0.8px rgba(0, 0, 0, 0.44);
+  --lg-chromatic-rim:
+    inset 0 1.2px 0.9px rgba(255, 255, 255, 0.48),
+    inset 1.2px 0 1.4px rgba(105, 224, 255, 0.34),
+    inset -1.2px -1px 1.4px rgba(255, 190, 165, 0.22),
+    inset 0 -1px 0.8px rgba(0, 0, 0, 0.5);
+  --lg-rest-pill-bg: rgba(255, 255, 255, 0.18);
+  --lg-caustic-color: rgba(255, 255, 255, 0.32);
+  --lg-shadow: 0 4px 12px rgba(0, 0, 0, 0.32), 0 1px 2px rgba(0, 0, 0, 0.22);
+  --lg-shadow-hover: 0 8px 22px rgba(0, 0, 0, 0.46), 0 2px 6px rgba(0, 0, 0, 0.28);
+  --lg-track-bg: rgba(0, 0, 0, 0.32);
+  --lg-lens-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.09) 100%);
+  --lg-lens-shadow: inset 0 1px 0.6px rgba(255, 255, 255, 0.34), 0 4px 12px rgba(0, 0, 0, 0.38);
+  --lg-active-bg: linear-gradient(180deg, rgba(235, 110, 88, 0.3) 0%, rgba(235, 110, 88, 0.14) 100%);
+  --lg-active-border: rgba(235, 110, 88, 0.5);
+
+  --ink-primary: #f1f6fd;
+  --ink-secondary: #a8b7cc;
+  --ink-muted: #76879e;
+
+  --vermilion: #f0745f;
+  --vermilion-soft: rgba(240, 116, 95, 0.2);
+  --jade: #28d4a4;
+  --jade-soft: rgba(40, 212, 164, 0.18);
+  --ochre: #ebb055;
+  --ochre-soft: rgba(235, 176, 85, 0.19);
+
+  --shadow-window: 0 6px 15px rgba(0, 0, 0, 0.5), 0 1px 4px rgba(0, 0, 0, 0.32);
+  --shadow-orb: 0 6px 15px rgba(0, 0, 0, 0.52), 0 1px 4px rgba(0, 0, 0, 0.34);
+  --scroll-thumb: rgba(215, 232, 255, 0.22);
+}
+
+* {
+  box-sizing: border-box;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+input,
+textarea {
+  user-select: text;
+  -webkit-user-select: text;
+  font-family: inherit;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent !important;
+  overflow: hidden;
+  font-family: "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei UI", "Segoe UI",
+    system-ui, -apple-system, sans-serif;
+  color: var(--ink-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Smooth 60fps resizing: pause heavy blur/shadows/transitions only while actively resizing window */
+.is-resizing *,
+.is-resizing *::before,
+.is-resizing *::after {
+  transition: none !important;
+  animation: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none !important;
+}
+
+.is-resizing .todo-scroll-area {
+  contain: layout style;
+}
+
+[data-theme="glass"] .main-window,
+[data-theme="glass"] .compact-shell,
+[data-theme="glass-dark"] .main-window,
+[data-theme="glass-dark"] .compact-shell {
+  background-image: var(--shell-glass-sheen);
+  box-shadow: var(--lg-chromatic-rim), var(--shadow-window);
+}
+
+[data-theme="glass"] .todo-card,
+[data-theme="glass-dark"] .todo-card {
+  box-shadow: var(--lg-specular-rim), 0 2px 8px rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(14px) saturate(175%);
+  -webkit-backdrop-filter: blur(14px) saturate(175%);
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border-radius: 999px;
+}
+
+.icon-btn {
+  --mx: 50%;
+  --my: 24%;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 29px;
+  height: 29px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  background: var(--lg-bg-subtle);
+  color: var(--ink-secondary);
+  cursor: pointer;
+  overflow: hidden;
+  padding: 0;
+  transform: translateZ(0) scale(1);
+  transition:
+    transform 0.32s var(--spring-bouncy),
+    background 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    color 0.18s ease;
+}
+
+.icon-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(circle 28px at var(--mx) var(--my), var(--lg-caustic-color), transparent 75%);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  pointer-events: none;
+}
+
+.icon-btn:hover {
+  transform: translateY(-1px) scale(1.07);
+  background: var(--lg-bg);
+  color: var(--ink-primary);
+  border-color: var(--lg-border-hover);
+  box-shadow: var(--lg-specular-rim), var(--lg-shadow);
+  backdrop-filter: blur(12px) saturate(160%);
+}
+
+.icon-btn:hover::before {
+  opacity: 1;
+}
+
+.icon-btn:active {
+  transform: scale(0.91);
+  transition: transform 0.08s ease;
+}
+
+.icon-btn.active {
+  color: var(--vermilion);
+  background: var(--lg-active-bg);
+  border-color: var(--lg-active-border);
+  box-shadow: var(--lg-specular-rim), var(--lg-shadow);
+}
+
+.icon-btn.danger:hover {
+  color: var(--vermilion);
+  background: var(--lg-active-bg);
+  border-color: var(--lg-active-border);
+}
+
+/* Seal Stamp "落定" Animation */
+@keyframes sealStampIn {
+  0% {
+    opacity: 0;
+    transform: scale(1.65) rotate(-10deg);
+  }
+  55% {
+    opacity: 1;
+    transform: scale(0.94) rotate(-4deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(-4deg);
+  }
+}
+
+.settled-stamp-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 7px;
+  border: 1.5px solid var(--vermilion);
+  border-radius: 4px;
+  color: var(--vermilion);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  background: var(--vermilion-soft);
+  animation: sealStampIn 0.34s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  pointer-events: none;
+}
+
+/* Smooth list reorder transitions */
+.todo-list-move,
+.todo-list-enter-active,
+.todo-list-leave-active {
+  transition: all 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.todo-list-enter-from,
+.todo-list-leave-to {
+  opacity: 0;
+  transform: translateY(8px) scale(0.98);
+}
